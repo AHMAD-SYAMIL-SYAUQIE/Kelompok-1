@@ -1,4 +1,5 @@
-<!DOCTYDPE html>
+```html
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -11,31 +12,43 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
+font-family:Arial,sans-serif;
 }
 
 body{
-font-family:Arial;
-background:linear-gradient(to right,#141e30,#243b55);
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+min-height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
-min-height:100vh;
+padding:20px;
 }
 
 .card{
-width:400px;
 background:white;
-padding:30px;
-border-radius:20px;
+width:420px;
+border-radius:25px;
+overflow:hidden;
+box-shadow:0 15px 40px rgba(0,0,0,0.3);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.header{
+background:linear-gradient(to right,#141e30,#243b55);
+padding:40px;
 text-align:center;
-box-shadow:0 10px 30px rgba(0,0,0,0.3);
+color:white;
 }
 
 .profile{
 width:120px;
 height:120px;
-background:#243b55;
-color:white;
+background:white;
+color:#243b55;
 border-radius:50%;
 display:flex;
 justify-content:center;
@@ -43,15 +56,39 @@ align-items:center;
 margin:auto;
 font-size:40px;
 font-weight:bold;
+border:4px solid rgba(255,255,255,0.4);
 }
 
-h1{
+.header h1{
 margin-top:20px;
+font-size:28px;
 }
 
-.subtitle{
-color:gray;
-margin-top:10px;
+.header p{
+margin-top:8px;
+opacity:0.9;
+}
+
+.content{
+padding:30px;
+}
+
+.info{
+margin-bottom:25px;
+}
+
+.info h2{
+margin-bottom:10px;
+color:#243b55;
+}
+
+.info p{
+margin:8px 0;
+color:#444;
+}
+
+.skills{
+margin-top:20px;
 }
 
 .skill{
@@ -61,6 +98,24 @@ color:white;
 padding:8px 15px;
 border-radius:20px;
 margin:5px;
+font-size:14px;
+}
+
+.footer{
+margin-top:25px;
+text-align:center;
+font-size:14px;
+color:gray;
+}
+
+.branch{
+margin-top:15px;
+padding:10px;
+background:#eef4ff;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+color:#243b55;
 }
 
 </style>
@@ -70,25 +125,52 @@ margin:5px;
 
 <div class="card">
 
+<div class="header">
+
 <div class="profile">
 AS
 </div>
 
 <h1>AHMAD SYAMIL SYAUQIE</h1>
 
-<p class="subtitle">
-TMJ 4B | Pemrograman Perangkat Jaringan
-</p>
+<p>TMJ 4B | Pemrograman Perangkat Jaringan</p>
 
-<p>Kelompok 1</p>
+</div>
 
-<h3>Keahlian</h3>
+<div class="content">
+
+<div class="info">
+<h2>Informasi Mahasiswa</h2>
+
+<p><strong>Nama:</strong> Ahmad Syamil Syauqie</p>
+<p><strong>Kelas:</strong> TMJ 4B</p>
+<p><strong>Kelompok:</strong> Kelompok 1</p>
+<p><strong>Mata Kuliah:</strong> Pemrograman Perangkat Jaringan</p>
+</div>
+
+<div class="skills">
+<h2>Keahlian</h2>
 
 <span class="skill">Linux</span>
 <span class="skill">GitHub</span>
 <span class="skill">HTML</span>
+<span class="skill">Networking</span>
+<span class="skill">CSS</span>
+</div>
+
+<div class="branch">
+Branch: ahmad-syamil-syauqie
+</div>
+
+<div class="footer">
+Tugas GitHub Pemrograman Jaringan
+</div>
+
+</div>
 
 </div>
 
 </body>
 </html>
+```
+
